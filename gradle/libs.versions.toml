@@ -33,7 +33,7 @@ ktor = "3.6.1"
 
 # UI libraries
 coil = "3.6.3"
-browser = "1.8.0"
+browser = "1.10.0"
 exifinterface = "1.4.1"
 
 # Location

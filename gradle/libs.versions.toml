@@ -29,7 +29,7 @@ serialization = "1.13.0"
 collectionsImmutable = "0.5.2"
 
 # Backend / networking
-ktor = "3.6.1"
+ktor = "3.6.2"
 
 # UI libraries
 coil = "3.6.3"
